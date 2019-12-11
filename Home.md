@@ -3,13 +3,13 @@
 
 [Supplemental Specification](https://github.com/CS262e-Eteam/Client/wiki/Supplemental-Specifications)
 
-[Domain Model](https://github.com/CS262e-Eteam/Client/wiki/Domain-Model)
+[Domain Model](https://github.com/CS262e-Eteam/Client-Firebase-Connected-/wiki/Domain-Model)
 
-[User Interface Model](https://github.com/CS262e-Eteam/Client/wiki/User-Interface-Model)
+[User Interface Model](https://github.com/CS262e-Eteam/Client-Firebase-Connected-/wiki/User-Interface-Model)
 
-[Database Schema](https://github.com/CS262e-Eteam/Client/wiki/Database-Schema)
+[Database Schema](https://github.com/CS262e-Eteam/Client-Firebase-Connected-/wiki/Database-Schema)
 
-[Testability](https://github.com/CS262e-Eteam/Client/wiki/Testability)
+[Testability](https://github.com/CS262e-Eteam/Client-Firebase-Connected-/wiki/Testability)
 
 <!--- ## Domain Model
 <img src = "https://github.com/CS262e-Eteam/Client/blob/master/Domain-Model.png?raw=true" alt = "Domain Model">
